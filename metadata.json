@@ -1,0 +1,6 @@
+{
+  "name": "CallShield",
+  "description": "Digital Arrest Scam Safety Assistant — analyze suspicious calls, run live triage checks, follow emergency lockdown protocols, and log incidents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
